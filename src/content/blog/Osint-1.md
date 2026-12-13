@@ -70,7 +70,7 @@ Jika dirasa sulit untuk melakukan penginstallan dan lainnya, berikut beberapa li
 
 ```
 - whatsmyname.app
-- usersearch.org
+- https://usersearch.com/
 - instantusername.com
 ```
 # Kesimpulan
